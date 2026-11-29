@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-11-28T04:55:54.434327+00:00",
+  "generated_at": "2026-11-29T03:54:47.082743+00:00",
   "repository": "lzo-catty/proxy-rules",
   "source_revision": "9afd797c32f7a0b294f274162910682a3c520d37",
   "upstream": {
     "repository": "Loyalsoldier/v2ray-rules-dat",
-    "revision": "a7b3aa30aa88aa4c33bead15a1d06343c8fbfba5",
+    "revision": "50fd06259c8543144976fc1699e9d2e60c1dda00",
     "sha256": {
-      "geosite.dat": "807f88fbdb144a41b3fc9fcb8a9d3fdbc45dee1e6c112a232cff91dda70f4055",
+      "geosite.dat": "ab24865c8467b7be639e9f220c6a8a9e528ae29dbcb53e53ab22915aed312bc6",
       "geoip.dat": "9dc8e7de8db8300ce27b606f4a30632265713d2f33bcc568c0d2c44c825c8687",
-      "reject": "5740d4791bc9401165cb414bd841c71d3e8280cc25825d3bf959e0c25d1b7fd9",
+      "reject": "5fba154a547565a317e16aa90637b01d8b748a0f3b3a2b49c4a2c68b2783eaa7",
       "direct": "6f0a812e5b6a240bc4555d4989ca227ade3eb2151a55b85d25aa9d4d711975cb",
       "proxy": "3065a7feb146c15ef379d18c8bc8d981e9c78051fea9f2d465dd2f8162ed6793"
     }
@@ -122,7 +122,7 @@
     }
   ],
   "counts": {
-    "reject": 204783,
+    "reject": 205156,
     "reject-extra": 0,
     "custom-reject": 0,
     "direct": 110250,
@@ -163,7 +163,7 @@
     "google-extra": 2
   },
   "sha256": {
-    "reject.yaml": "6cf29a36fcf15666cd2896864fad250d4906f16dd67ab5efd9e19123f0e17ae6",
+    "reject.yaml": "60cef2ffba7c71574fc70dc22e8142099d7fae7666f16e84ba1531bf11dac2af",
     "reject-extra.yaml": "0b2efabe5f713ed12bd02e9d9b6bee10d365dfd03845745f5ce7805ba44afae4",
     "custom-reject.yaml": "0b2efabe5f713ed12bd02e9d9b6bee10d365dfd03845745f5ce7805ba44afae4",
     "direct.yaml": "ef5b7cd62c8586064b6e5e2bc5b40e3ecefbb9d1b8ce4168c95ffd667d449fc3",
