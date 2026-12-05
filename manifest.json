@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-04T11:39:44.837986+00:00",
+  "generated_at": "2026-12-05T04:41:57.689620+00:00",
   "repository": "lzo-catty/proxy-rules",
   "source_revision": "9afd797c32f7a0b294f274162910682a3c520d37",
   "upstream": {
     "repository": "Loyalsoldier/v2ray-rules-dat",
-    "revision": "0bc51606af43796daad6c5bf69513158254ac9c1",
+    "revision": "b6975be42982b60ccf47ef23474249a295a0a5d7",
     "sha256": {
-      "geosite.dat": "588e797a3ea26dabfe6f3795a06c53568746297a89528534b53214f7b89bfece",
+      "geosite.dat": "e65ccf5bca015565328595689aff7ccd88ab86e34b34048a9e62df21e80c99b4",
       "geoip.dat": "00e3003d790c8e28cc5a177d296226dc0f630c296382abd00e6222064ecdc5a0",
-      "reject": "a4f003442ef2623b94f4cae0c69b26fa2c0d852177810ef6bfb589a5e82f0ea3",
+      "reject": "e057ec190511ba8309e043c0abcf7d9f90f1056c5942235073560e847117b117",
       "direct": "757d84913732ee599f0905fb5d4ec7e7474ffe1a6e9dfd381b5f803201478a2b",
-      "proxy": "642c510b7a4cd281a2b6938ab49d093b47db4bad0d67da4cd2738f50ca621f96"
+      "proxy": "83fc12a42782e947798a4bbe5e9af6d64ffa665d0338d1282417c54cd87abae1"
     }
   },
   "services": [
@@ -122,13 +122,13 @@
     }
   ],
   "counts": {
-    "reject": 208460,
+    "reject": 208802,
     "reject-extra": 0,
     "custom-reject": 0,
     "direct": 110165,
     "direct-extra": 8,
     "custom-direct": 0,
-    "proxy": 27294,
+    "proxy": 27299,
     "proxy-extra": 151,
     "custom-proxy": 0,
     "bilibili": 53,
@@ -137,7 +137,7 @@
     "telegram-extra": 12,
     "youtube": 178,
     "youtube-extra": 0,
-    "chatgpt": 24,
+    "chatgpt": 28,
     "chatgpt-extra": 1,
     "claude": 21,
     "claude-extra": 0,
@@ -163,13 +163,13 @@
     "google-extra": 2
   },
   "sha256": {
-    "reject.yaml": "83908536c4e8b29acc0399588c3c9a93958786d8c3bb301711a853d07daf535f",
+    "reject.yaml": "e10fa23d7419b20282a9f254b2fb7d09866a63d812b78bbc97423b54733c27f8",
     "reject-extra.yaml": "0b2efabe5f713ed12bd02e9d9b6bee10d365dfd03845745f5ce7805ba44afae4",
     "custom-reject.yaml": "0b2efabe5f713ed12bd02e9d9b6bee10d365dfd03845745f5ce7805ba44afae4",
     "direct.yaml": "7f72cd9a09f42cb21d1fc48acb15d496230100b109ec9dd3e46174638080e64e",
     "direct-extra.yaml": "b562578b6157dfff2cf05658bacfd700cb8d7d6db0405f10f93cbb22aa5b48cc",
     "custom-direct.yaml": "0b2efabe5f713ed12bd02e9d9b6bee10d365dfd03845745f5ce7805ba44afae4",
-    "proxy.yaml": "6e7a03168f60478abaf136a32b392e5c156fba1dd2fda2a6d6239467693fa162",
+    "proxy.yaml": "ae3489425c58c271e294bdbc40db52ecf0eb43bd0624471e633090bf1b09804b",
     "proxy-extra.yaml": "41c6076888977e76b2df3a46771a5dc673575c67aceaa80c0c15e21c9eaca7ab",
     "custom-proxy.yaml": "0b2efabe5f713ed12bd02e9d9b6bee10d365dfd03845745f5ce7805ba44afae4",
     "bilibili.yaml": "86bf3f59e821bad902f9594a08e52a4bedd260e23b31c1e2ae674dd3fd08dee4",
@@ -178,7 +178,7 @@
     "telegram-extra.yaml": "0368ba6995ff4d41a95ca431ed0b23744de3f16d4fa6ff269f7f1258ba738ab1",
     "youtube.yaml": "ad65b10e9bbfd3e69e50f9d596ee93d2a60fef8a702a7d87eddf64814d4f0671",
     "youtube-extra.yaml": "0b2efabe5f713ed12bd02e9d9b6bee10d365dfd03845745f5ce7805ba44afae4",
-    "chatgpt.yaml": "cd2a7eba96b5ba87133e91f63ef71ca977d8e03e0ff70417b47787cec44c82ea",
+    "chatgpt.yaml": "cf9fb72020e4bfb829bf62f31707912d0760361b76457e194bf2b963774bc539",
     "chatgpt-extra.yaml": "ff71bc2d26f1bb7603144f98935f7b2a30117cb073d60f4306255aead337dd24",
     "claude.yaml": "5258ac9321fdf69de7c817f53119cef42c5e75f97bb4dbaf10543bcb766d76ad",
     "claude-extra.yaml": "0b2efabe5f713ed12bd02e9d9b6bee10d365dfd03845745f5ce7805ba44afae4",
