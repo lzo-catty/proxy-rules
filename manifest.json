@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-12T12:27:38.684183+00:00",
+  "generated_at": "2026-12-13T10:15:05.767748+00:00",
   "repository": "lzo-catty/proxy-rules",
   "source_revision": "9afd797c32f7a0b294f274162910682a3c520d37",
   "upstream": {
     "repository": "Loyalsoldier/v2ray-rules-dat",
-    "revision": "08623ed4329b76609ed96562a3263199ce63006c",
+    "revision": "ca8275b2f9393969ad21a99ef23a3bc58ad57eac",
     "sha256": {
-      "geosite.dat": "593c8b7bc379ca8eebf068fb5b2abebe18a5e5e5283ab118e1a077e77d05f6b0",
+      "geosite.dat": "eebe2743c40a65d3197f272c853bfd48cde5a4b86fb40f0d6c55ec3ad46b23cb",
       "geoip.dat": "51f2d65dc6427334235b09e1477963c087241d25f0c16bbf9da744d1f4b51013",
-      "reject": "06b760b6f605184bff7618395f8eccbea90adde6afcf99505c84538b0d04c2fb",
-      "direct": "f9a8777a316a99fa1777e097263e7ed92285869be4c1455c54d0a2e081f53dbb",
-      "proxy": "eb41540962faf90392c70fd38b9a0d163fbe503797e5a03bd658ef6b2a593950"
+      "reject": "667fcd9b05eafe9f5508c10542693f423b333fc470f6081fa827727c7999d9ed",
+      "direct": "ed925b38112a877ec1dae4f6ecba6370ff57fcaa60414dd0b562684952420560",
+      "proxy": "0d4d52784128ad07890191f6ca643da4270508fb865d350962f4a2b6e8d604f5"
     }
   },
   "services": [
@@ -122,13 +122,13 @@
     }
   ],
   "counts": {
-    "reject": 212490,
+    "reject": 212797,
     "reject-extra": 0,
     "custom-reject": 0,
-    "direct": 108681,
+    "direct": 108645,
     "direct-extra": 8,
     "custom-direct": 0,
-    "proxy": 27305,
+    "proxy": 27312,
     "proxy-extra": 151,
     "custom-proxy": 0,
     "bilibili": 53,
@@ -141,7 +141,7 @@
     "chatgpt-extra": 1,
     "claude": 21,
     "claude-extra": 0,
-    "gemini": 50,
+    "gemini": 57,
     "gemini-extra": 0,
     "github": 66,
     "github-extra": 0,
@@ -159,17 +159,17 @@
     "apple-extra": 0,
     "microsoft": 761,
     "microsoft-extra": 0,
-    "google": 1079,
+    "google": 1085,
     "google-extra": 2
   },
   "sha256": {
-    "reject.yaml": "bf00554faab54b6efabd41515875fe76de52027bcd62c25857f0a7d9a352d096",
+    "reject.yaml": "c2272f110faf8d909bb9b0e406e85757fc5260cb6a151d19b60f4794bbba2b32",
     "reject-extra.yaml": "0b2efabe5f713ed12bd02e9d9b6bee10d365dfd03845745f5ce7805ba44afae4",
     "custom-reject.yaml": "0b2efabe5f713ed12bd02e9d9b6bee10d365dfd03845745f5ce7805ba44afae4",
-    "direct.yaml": "231f083492edf545057066e2bd52c1a4cae271b141f4119b82a7609aca4d6910",
+    "direct.yaml": "5459cfceca9d73bbaa9b44acdc64d81060dd4e860258ae919b3f6a069bcff3d6",
     "direct-extra.yaml": "b562578b6157dfff2cf05658bacfd700cb8d7d6db0405f10f93cbb22aa5b48cc",
     "custom-direct.yaml": "0b2efabe5f713ed12bd02e9d9b6bee10d365dfd03845745f5ce7805ba44afae4",
-    "proxy.yaml": "3d0d163bb8f945605df6fdf152eb653f28a4baced06944e6aa0266d2458634c6",
+    "proxy.yaml": "05156584795600ba8328e0faa7bae1d84b4077c5493449ea2ec15d8d68619113",
     "proxy-extra.yaml": "41c6076888977e76b2df3a46771a5dc673575c67aceaa80c0c15e21c9eaca7ab",
     "custom-proxy.yaml": "0b2efabe5f713ed12bd02e9d9b6bee10d365dfd03845745f5ce7805ba44afae4",
     "bilibili.yaml": "86bf3f59e821bad902f9594a08e52a4bedd260e23b31c1e2ae674dd3fd08dee4",
@@ -182,7 +182,7 @@
     "chatgpt-extra.yaml": "ff71bc2d26f1bb7603144f98935f7b2a30117cb073d60f4306255aead337dd24",
     "claude.yaml": "5258ac9321fdf69de7c817f53119cef42c5e75f97bb4dbaf10543bcb766d76ad",
     "claude-extra.yaml": "0b2efabe5f713ed12bd02e9d9b6bee10d365dfd03845745f5ce7805ba44afae4",
-    "gemini.yaml": "d58789bdd2d12460957cb20778902cc2f2d0559620122069fade74e3ffdbb8fc",
+    "gemini.yaml": "a1b0c4bc02216ab3d8a403efaafe7173f0d82c98009f953205c81e58f166c99d",
     "gemini-extra.yaml": "0b2efabe5f713ed12bd02e9d9b6bee10d365dfd03845745f5ce7805ba44afae4",
     "github.yaml": "a6d322b69f08b13b59c800c0f9d672763409a40baad29f3ef466348b73f0b05e",
     "github-extra.yaml": "0b2efabe5f713ed12bd02e9d9b6bee10d365dfd03845745f5ce7805ba44afae4",
@@ -200,7 +200,7 @@
     "apple-extra.yaml": "0b2efabe5f713ed12bd02e9d9b6bee10d365dfd03845745f5ce7805ba44afae4",
     "microsoft.yaml": "5d13586c3ce6399f3a8f764d855ae3d3052e0e2a75d58c3900a3c97b1514d2d9",
     "microsoft-extra.yaml": "0b2efabe5f713ed12bd02e9d9b6bee10d365dfd03845745f5ce7805ba44afae4",
-    "google.yaml": "57b394c3f0bd536326ef36f34fc54f64e5edf92cfa6e12ff6f3fad7cdf715f39",
+    "google.yaml": "707482b0f1889b84e7118ee64ca4b2dc7ec1d58b393bc8ad837d44a2e1067a35",
     "google-extra.yaml": "1ad83546059761985124c004b48aaa4d38b43b97c8c5c3fa06443b760776ab2a",
     "rules-config.yaml": "5c604119622337f5162c3590493f8672a2d027e255e264e97fca2a7e1900694a",
     "flclash.js": "387a951778d34d3f3bdbf67975b18086294b3015a9e233bb8d29caea9b3f1ca3",
