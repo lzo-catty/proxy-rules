@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-21T02:35:42.655207+00:00",
+  "generated_at": "2026-12-22T04:08:03.538763+00:00",
   "repository": "lzo-catty/proxy-rules",
   "source_revision": "9afd797c32f7a0b294f274162910682a3c520d37",
   "upstream": {
     "repository": "Loyalsoldier/v2ray-rules-dat",
-    "revision": "48675f02331dc48b4a724b723cfbf9c5e0e23e98",
+    "revision": "b17b6e680e52a91e7a0039be4030a68ad2660ac0",
     "sha256": {
-      "geosite.dat": "31d02d843e26c8d2cd99ddd914211b1c78bf70ebfac88ff77d27134ac8685602",
+      "geosite.dat": "a5cb3b92ad037a8dd2c7e92e6e73ee108113df53a31ef40dd1fbe4dacb84c376",
       "geoip.dat": "ccffaf79d3d76e0474ebdf5c9abc33cd6912f68a22898abddf32c8c063f0eeef",
-      "reject": "9f6c8cae8637512860bf49180dc723927a16793abcf066b3ba4af522ecf29fea",
+      "reject": "3b89d843d0a71718efe23a0d122114bb9dbe281bb7734d209e2a1647367402c6",
       "direct": "cad59a1d0e3bc25c3dcf49ea58cf3366987815e06545203942758b7452926748",
-      "proxy": "28137bac568a1c070aabf37960dcd97a6c3f0188df941f02d3f8b066445ea796"
+      "proxy": "cead1576c0b91d5dc50575ba52648b7c6ae8804245e38c30d5a623dc03cd3927"
     }
   },
   "services": [
@@ -122,13 +122,13 @@
     }
   ],
   "counts": {
-    "reject": 217168,
+    "reject": 217549,
     "reject-extra": 0,
     "custom-reject": 0,
     "direct": 108202,
     "direct-extra": 3,
     "custom-direct": 0,
-    "proxy": 26901,
+    "proxy": 26902,
     "proxy-extra": 151,
     "custom-proxy": 0,
     "bilibili": 53,
@@ -163,13 +163,13 @@
     "google-extra": 2
   },
   "sha256": {
-    "reject.yaml": "3d234a94d95ada884852d8215c22ca718f3e98d024a71a2ba224ca5da851509e",
+    "reject.yaml": "df8d1c07d225b78ee3d0b472d7cf7b6f49f8a95cc52f2b65f4030b633aaa9bc2",
     "reject-extra.yaml": "0b2efabe5f713ed12bd02e9d9b6bee10d365dfd03845745f5ce7805ba44afae4",
     "custom-reject.yaml": "0b2efabe5f713ed12bd02e9d9b6bee10d365dfd03845745f5ce7805ba44afae4",
     "direct.yaml": "a9666329a9b11b00513e81b026262d870281b5c7c1e4d335a9031adec855376c",
     "direct-extra.yaml": "6fb1d8b169eae7ced9434ca1ff1490c2242316b92dd7bbc3f67c4df5124146e6",
     "custom-direct.yaml": "0b2efabe5f713ed12bd02e9d9b6bee10d365dfd03845745f5ce7805ba44afae4",
-    "proxy.yaml": "ae2622183c2131a63cca9dcda01073e514d667b67a44092cb8a1c52ab0547fc0",
+    "proxy.yaml": "604aeca0660d97582fc3f83f90afb9d37aec484a767991b39f32b9cb205fd0ab",
     "proxy-extra.yaml": "41c6076888977e76b2df3a46771a5dc673575c67aceaa80c0c15e21c9eaca7ab",
     "custom-proxy.yaml": "0b2efabe5f713ed12bd02e9d9b6bee10d365dfd03845745f5ce7805ba44afae4",
     "bilibili.yaml": "86bf3f59e821bad902f9594a08e52a4bedd260e23b31c1e2ae674dd3fd08dee4",
